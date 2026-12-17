@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title><%= title %></title>
+
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #f4f4f4;
+                margin: 0;
+                padding: 30px;
+            }
+
+            .container {
+                max-width: 800px;
+                margin: auto;
+                background-color: white;
+                padding: 30px;
+                border-radius: 10px;
+            }
+
+            h1 {
+                color: #2457a7;
+                text-align: center;
+            }
+
+            h2{
+                color: #333;
+            }
+
+            li {
+                margin-bottom: 20px;
+                line-height: 1.6;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="container">
+            <h2><%= myName %></h2>
+            <h1><%= title %></h1>
+
+            <ul>
+                <% definitions.forEach(function(item) { %>
+                <li>
+                    <strong><%= item.name %>:</strong>
+                    <%= item.description %>
+                </li>
+                <% }); %>
+            </ul>
+        </div>
+    </body>
+</html>
